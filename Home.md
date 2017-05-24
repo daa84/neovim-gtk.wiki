@@ -1,3 +1,4 @@
 Welcome to the neovim-gtk wiki!
 
-[[User manual|GUI]]
+* [[User manual|GUI]]
+* [[Configuration]]
