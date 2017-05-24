@@ -1,25 +1,25 @@
 # Configuration
 GUI specific configuration can be placed at `ginit.vim` file. Usually at `~/.config/nvim/ginit.vim` path.
 In this file it is possible to set nvim-gtk specific settings by check `g:GtkGuiLoaded` variable.
-```vimscript
+```vim
 if exists('g:GtkGuiLoaded')
   " some code here
 endif
 ```
 # Font settings
 By default gnome settings are used:
-```
+```bash
 gsettings get org.gnome.desktop.interface monospace-font-name
 ```
 
 Also it is possible to set font use next command:
-```
+```vim
 call rpcnotify(1, 'Gui', 'Font', 'DejaVu Sans Mono 12')
 ```
 
 Or just use neovim-qt config commands:
-```
-GuiFont <font-name>:h14
+```vim
+GuiFont Font Name:h14
 ```
 
 neovim-qt api support limited to only font settings.
