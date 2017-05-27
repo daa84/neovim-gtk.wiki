@@ -24,5 +24,11 @@ GuiFont Font Name:h14
 
 neovim-qt api support limited to only font settings.
 
-# Commands
+# Options
+To enable external autocompletion popup menu (this function limited a bit, so disabled by default)
+```vim
+call rpcnotify(1, 'Gui', 'Option', 'Popupmenu', 1)
+```
+
+# Runtime
 There is NeoVIM plugin to support neovim-gtk commands. This plugin by default installed at `$(PREFIX)/share/nvim-gtk/runtime` and automatically loaded at startup. But this path can be overwritten by setting environment variable `NVIM_GTK_RUNTIME_PATH`.
