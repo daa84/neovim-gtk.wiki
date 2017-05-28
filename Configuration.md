@@ -29,6 +29,10 @@ To enable external autocompletion popup menu (this function limited a bit, so di
 ```vim
 call rpcnotify(1, 'Gui', 'Option', 'Popupmenu', 1)
 ```
+To disable external tabline (enabled by default)
+```vim
+call rpcnotify(1, 'Gui', 'Option', 'Tabline', 0)
+```
 
 # Runtime
 There is NeoVIM plugin to support neovim-gtk commands. This plugin by default installed at `$(PREFIX)/share/nvim-gtk/runtime` and automatically loaded at startup. But this path can be overwritten by setting environment variable `NVIM_GTK_RUNTIME_PATH`.
