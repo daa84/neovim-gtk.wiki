@@ -24,6 +24,9 @@ GuiFont Font Name:h14
 
 neovim-qt api support limited to only font settings.
 
+# Ligatures
+No need to any addition configuration for ligature support, just use special font (e.g. [Fira Code](https://github.com/tonsky/FiraCode))
+
 # Options
 To enable external autocompletion popup menu (this function limited a bit, so disabled by default)
 ```vim
