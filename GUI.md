@@ -8,3 +8,6 @@ This view allow to search for old files that was open before (see `oldfiles` com
 [[/images/nvim-gtk-error-page.png]]
 
 In case of some error while starting nvim instance - error message with possible solutions is given
+
+# Plugin Manager
+[[/images/nvim-gtk-plugin-manager.png]]
