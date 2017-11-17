@@ -28,9 +28,9 @@ neovim-qt api support limited to only font settings.
 No addition configuration needed, just use special font (e.g. [Fira Code](https://github.com/tonsky/FiraCode))
 
 # Options
-To enable external autocompletion popup menu (this function limited a bit, so disabled by default)
+To disable external autocompletion popup menu (enabled by default)
 ```vim
-call rpcnotify(1, 'Gui', 'Option', 'Popupmenu', 1)
+call rpcnotify(1, 'Gui', 'Option', 'Popupmenu', 0)
 ```
 To disable external tabline (enabled by default)
 ```vim
