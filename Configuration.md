@@ -36,7 +36,10 @@ To disable external tabline (enabled by default)
 ```vim
 call rpcnotify(1, 'Gui', 'Option', 'Tabline', 0)
 ```
-`NVIM_GTK_NO_HEADERBAR=1` environment variable hides 'headerbar' bar.
+## Environment variables
+`NVIM_GTK_NO_HEADERBAR=1` hides 'headerbar' bar.
+
+`NVIM_GTK_PREFER_DARK_THEME=1` allow users to use the dark theme variant.
 
 # Runtime
 There is NeoVIM plugin to support neovim-gtk commands. This plugin by default installed at `$(PREFIX)/share/nvim-gtk/runtime` and automatically loaded at startup. But this path can be overwritten by setting environment variable `NVIM_GTK_RUNTIME_PATH`.
