@@ -41,6 +41,17 @@ call rpcnotify(1, 'Gui', 'Option', 'Tabline', 0)
 
 `NVIM_GTK_PREFER_DARK_THEME=1` allow users to use the dark theme variant.
 
+# Command line
+* nvim custom execution path (`nvim` by default)
+```
+nvim-gtk --nvim-bin-path=E:\Neovim\bin\nvim.exe
+```
+* wait timeout in seconds (`10` seconds by default)
+```
+nvim-gtk --timeout=10
+```
+If nvim does not response for 10 seconds - nvim-gtk will end execution with error.
+
 # Runtime
 There is NeoVIM plugin to support neovim-gtk commands. This plugin by default installed at `$(PREFIX)/share/nvim-gtk/runtime` and automatically loaded at startup. But this path can be overwritten by setting environment variable `NVIM_GTK_RUNTIME_PATH`.
 
