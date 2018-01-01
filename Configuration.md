@@ -53,7 +53,7 @@ nvim-gtk --timeout=10
 If nvim does not response for 10 seconds - nvim-gtk will end execution with error.
 
 # Clipboard
-To disable native gtk clipboard support `let g:GuiExternalClipboard = 1`
+To enable native gtk clipboard support `let g:GuiInternalClipboard = 1`
 
 # Runtime
 There is NeoVIM plugin to support neovim-gtk commands. This plugin by default installed at `$(PREFIX)/share/nvim-gtk/runtime` and automatically loaded at startup. But this path can be overwritten by setting environment variable `NVIM_GTK_RUNTIME_PATH`.
