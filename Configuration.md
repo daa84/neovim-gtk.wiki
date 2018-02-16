@@ -51,6 +51,10 @@ nvim-gtk --nvim-bin-path=E:\Neovim\bin\nvim.exe
 nvim-gtk --timeout=10
 ```
 If nvim does not response for 10 seconds - nvim-gtk will end execution with error.
+* nvim-gtk stores window size and load it on start, it is possible to disable this behavior by passing option:
+```
+nvim-gtk --disable-win-restore
+```
 
 # Clipboard
 To enable native gtk clipboard support `let g:GuiInternalClipboard = 1`
