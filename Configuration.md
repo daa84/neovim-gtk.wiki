@@ -63,6 +63,9 @@ nvim-gtk --disable-win-restore
 # Clipboard
 To enable native gtk clipboard support `let g:GuiInternalClipboard = 1`
 
+# Commands
+`NGToggleSidebar` - toggle sidebar
+
 # Runtime
 There is NeoVIM plugin to support neovim-gtk commands. This plugin by default installed at `$(PREFIX)/share/nvim-gtk/runtime` and automatically loaded at startup. But this path can be overwritten by setting environment variable `NVIM_GTK_RUNTIME_PATH`.
 
