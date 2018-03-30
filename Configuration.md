@@ -36,6 +36,10 @@ To disable external tabline (enabled by default)
 ```vim
 call rpcnotify(1, 'Gui', 'Option', 'Tabline', 0)
 ```
+To enable cmdline popup (disabled by default). This function currently have some limitations.
+```vim
+call rpcnotify(1, 'Gui', 'Option', 'Cmdline', 1)
+```
 ## Environment variables
 `NVIM_GTK_NO_HEADERBAR=1` hides 'headerbar' bar.
 
