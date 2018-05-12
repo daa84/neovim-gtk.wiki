@@ -27,6 +27,16 @@ neovim-qt api support limited to only font settings.
 # Ligatures
 No addition configuration needed, just use special font (e.g. [Fira Code](https://github.com/tonsky/FiraCode))
 
+# OpenType features
+You can enable opentype features (e.g. for [Iosevka](https://github.com/be5invis/Iosevka) font) with command `GuiFontFeatures`
+```vim
+GuiFontFeatures PURS, cv17
+```
+or rpc call
+```vim
+call rpcnotify(1, 'Gui', 'FontFeatures', 'PURS, cv17')
+```
+
 # Options
 To disable external autocompletion popup menu (enabled by default)
 ```vim
