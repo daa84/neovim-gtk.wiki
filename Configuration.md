@@ -71,6 +71,10 @@ If nvim does not response for 10 seconds - nvim-gtk will end execution with erro
 ```
 nvim-gtk --disable-win-restore
 ```
+Arguments after `--` will be passed directly to Neovim:
+```
+nvim-gtk -- -u NONE
+```
 
 # Clipboard
 To enable native gtk clipboard support `let g:GuiInternalClipboard = 1`
