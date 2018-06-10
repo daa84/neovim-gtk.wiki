@@ -55,8 +55,6 @@ call rpcnotify(1, 'Gui', 'Option', 'Cmdline', 1)
 
 `NVIM_GTK_PREFER_DARK_THEME=1` allow users to use the dark theme variant.
 
-`NVIM_GTK_DOUBLE_BUFFER=1` enable double buffer for rendering. By default gtk use double buffer for rendering but in some unknown cases it does not (see [#57](https://github.com/daa84/neovim-gtk/issues/57)).
-
 # Command line
 * nvim custom execution path (`nvim` by default)
 ```
