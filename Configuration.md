@@ -56,18 +56,23 @@ call rpcnotify(1, 'Gui', 'Option', 'Cmdline', 1)
 `NVIM_GTK_PREFER_DARK_THEME=1` allow users to use the dark theme variant.
 
 # Command line
-* nvim custom execution path (`nvim` by default)
+nvim custom execution path (`nvim` by default)
 ```
 nvim-gtk --nvim-bin-path=E:\Neovim\bin\nvim.exe
 ```
-* wait timeout in seconds (`10` seconds by default)
+wait timeout in seconds (`10` seconds by default)
 ```
 nvim-gtk --timeout=10
 ```
-If nvim does not response for 10 seconds - nvim-gtk will end execution with error.
-* nvim-gtk stores window size and load it on start, it is possible to disable this behavior by passing option:
+_If nvim does not response for 10 seconds - nvim-gtk will end execution with error._
+
+nvim-gtk stores window size and load it on start, it is possible to disable this behavior by passing option:
 ```
 nvim-gtk --disable-win-restore
+```
+nvim-gtk do fork after start do detach from console, this can be prevented by passing option:
+```
+nvim-gtk --no-fork
 ```
 Arguments after `--` will be passed directly to Neovim:
 ```
