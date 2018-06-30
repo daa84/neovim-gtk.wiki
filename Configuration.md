@@ -84,6 +84,7 @@ To enable native gtk clipboard support `let g:GuiInternalClipboard = 1`
 
 # Commands
 `NGToggleSidebar` - toggle sidebar
+
 `NGTransparency` - enable transparency. Command take one or two arguments. First one is background alpha. This value does not change alpha of areas filled with non background color. Second argument is filled alpha.
 
 # Runtime
