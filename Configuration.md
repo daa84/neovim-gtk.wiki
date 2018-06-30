@@ -86,6 +86,7 @@ To enable native gtk clipboard support `let g:GuiInternalClipboard = 1`
 `NGToggleSidebar` - toggle sidebar
 
 `NGTransparency` - enable transparency. Command take one or two arguments. First one is background alpha. This value does not change alpha of areas filled with non background color. Second argument is filled alpha.
+Example: `:NGTransparency .5 .5` `:NGTransparency .8` 
 
 # Runtime
 There is NeoVIM plugin to support neovim-gtk commands. This plugin by default installed at `$(PREFIX)/share/nvim-gtk/runtime` and automatically loaded at startup. But this path can be overwritten by setting environment variable `NVIM_GTK_RUNTIME_PATH`.
