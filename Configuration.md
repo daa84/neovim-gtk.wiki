@@ -55,6 +55,8 @@ call rpcnotify(1, 'Gui', 'Option', 'Cmdline', 1)
 
 `NVIM_GTK_PREFER_DARK_THEME=1` allow users to use the dark theme variant.
 
+`NVIM_GTK_NO_WINDOW_DECORATION=1` disable window decorations.
+
 # Command line
 nvim custom execution path (`nvim` by default)
 ```
