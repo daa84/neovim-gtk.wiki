@@ -80,6 +80,10 @@ Arguments after `--` will be passed directly to Neovim:
 ```
 nvim-gtk -- -u NONE
 ```
+By default nvim-gtk disables nvim swap files because this in some cases makes nvim-gtk freeze (this will be fixed in nvim 0.3.2 and next option will be removed), to disable this behavior:
+```
+nvim-gtk --enable-swap
+``` 
 
 # Clipboard
 To enable native gtk clipboard support `let g:GuiInternalClipboard = 1`
