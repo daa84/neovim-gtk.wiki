@@ -58,32 +58,7 @@ call rpcnotify(1, 'Gui', 'Option', 'Cmdline', 1)
 `NVIM_GTK_NO_WINDOW_DECORATION=1` disable window decorations.
 
 # Command line
-nvim custom execution path (`nvim` by default)
-```
-nvim-gtk --nvim-bin-path=E:\Neovim\bin\nvim.exe
-```
-wait timeout in seconds (`10` seconds by default)
-```
-nvim-gtk --timeout=10
-```
-_If nvim does not response for 10 seconds - nvim-gtk will end execution with error._
-
-nvim-gtk stores window size and load it on start, it is possible to disable this behavior by passing option:
-```
-nvim-gtk --disable-win-restore
-```
-nvim-gtk do fork after start do detach from console, this can be prevented by passing option:
-```
-nvim-gtk --no-fork
-```
-Arguments after `--` will be passed directly to Neovim:
-```
-nvim-gtk -- -u NONE
-```
-By default nvim-gtk disables nvim swap files because this in some cases makes nvim-gtk freeze (this will be fixed in nvim 0.3.2 and next option will be removed), to disable this behavior:
-```
-nvim-gtk --enable-swap
-``` 
+`nvim-gtk -h`
 
 # Clipboard
 To enable native gtk clipboard support `let g:GuiInternalClipboard = 1`
