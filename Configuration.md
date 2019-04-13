@@ -72,6 +72,8 @@ Example: `:NGTransparency .5 .5` `:NGTransparency .8`
 `NGPreferDarkTheme` - enable/disable dark theme
 Example `:NGPreferDarkTheme on` `:NGPreferDarkTheme off`
 
+`ShowProjectView` - show project view
+
 # Runtime
 There is NeoVIM plugin to support neovim-gtk commands. This plugin by default installed at `$(PREFIX)/share/nvim-gtk/runtime` and automatically loaded at startup. But this path can be overwritten by setting environment variable `NVIM_GTK_RUNTIME_PATH`.
 
