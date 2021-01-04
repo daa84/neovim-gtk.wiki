@@ -50,6 +50,10 @@ To enable cmdline popup (disabled by default). This function currently have some
 ```vim
 call rpcnotify(1, 'Gui', 'Option', 'Cmdline', 1)
 ```
+To change cursor blinking (default: will continue to blink continuously). `'0'` will set the cursor to never blink, a positive number will set it to stop blinking after that number of blinks, and a negative value will make it never stop blinking.
+```vim
+call rpcnotify(1, 'Gui', 'Command', 'SetCursorBlink', '10')
+```
 ## Environment variables
 `NVIM_GTK_NO_HEADERBAR=1` hides 'headerbar' bar.
 
@@ -73,6 +77,8 @@ Example: `:NGTransparency .5 .5` `:NGTransparency .8`
 Example `:NGPreferDarkTheme on` `:NGPreferDarkTheme off`
 
 `NGShowProjectView` - show project view
+
+`NGSetCursorBlink` - set cursor blink, see the description in [options](#options). Example: `:NGSetCursorBlink 10`
 
 # Runtime
 There is NeoVIM plugin to support neovim-gtk commands. This plugin by default installed at `$(PREFIX)/share/nvim-gtk/runtime` and automatically loaded at startup. But this path can be overwritten by setting environment variable `NVIM_GTK_RUNTIME_PATH`.
